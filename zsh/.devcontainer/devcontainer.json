@@ -1,0 +1,30 @@
+{
+    "name": "zsh-dev",
+    "dockerComposeFile": "compose.yaml",
+    "service": "zsh-dev",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "vscode",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {
+            "configureZshAsDefaultShell": true
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "esbenp.prettier-vscode",
+                "oderwat.indent-rainbow",
+                "streetsidesoftware.code-spell-checker",
+                "mhutchie.git-graph",
+                "editorconfig.editorconfig",
+                "shardulm94.trailing-spaces"
+            ]
+        }
+    },
+    "initializeCommand": "echo 'initializeCommand...'",
+    "onCreateCommand": "echo 'onCreateCommand...'",
+    "postCreateCommand": "chown -R vscode:vscode /workspace || true",
+    "postStartCommand": "echo 'postStartCommand...'",
+    "postAttachCommand": "echo 'postAttachCommand...'",
+    "updateContentCommand": "echo 'updateContentCommand...'"
+}
